@@ -1,0 +1,14 @@
+* {
+  --brand-green: #04b500;
+  --brand-blue: #0689b0;
+  --font: "Roboto", sans-serif;
+}
+
+html, body {
+  overflow-x: hidden;
+}
+
+.app{
+  font-family: "Roboto", sans-serif;
+}
+
